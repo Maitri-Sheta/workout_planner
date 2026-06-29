@@ -1,13 +1,13 @@
-# FitPlan - AI Personalized Workout & Diet Planner 🏋️‍♀️🥗
+# FitPlan - AI Personalized Workout & Diet Planner 
 
 FitPlan is an intelligent, full-stack web application that generates highly personalized 7-day workout and Indian diet plans. It uses Groq's Llama 3 AI to analyze a user's body metrics, fitness goals, activity levels, diet preferences, and equipment availability to output custom routines and meals.
 
 ![FitPlan Preview](https://via.placeholder.com/1200x600.png?text=FitPlan+-+Your+Personal+AI+Fitness+Coach)
 
-### 🌍 Live Deployment
+###  Live Deployment
 - **Live Demo (Frontend)**: [https://workout-planner-ochre.vercel.app/](https://workout-planner-ochre.vercel.app/)
 - **API Backend**: [https://workout-planner-3ro6.onrender.com/](https://workout-planner-3ro6.onrender.com/)
-## ✨ Features
+##  Features
 
 - **Auth & Security:** Secure JWT-based authentication with refresh token rotation and in-memory access token storage.
 - **7-Step Onboarding:** Comprehensive wizard to collect Age, Gender, Height, Weight, Goal, Activity Level, Diet Preferences, Allergies, and Budget.
@@ -19,7 +19,7 @@ FitPlan is an intelligent, full-stack web application that generates highly pers
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Frontend:**
 - React 18 + Vite
@@ -37,7 +37,7 @@ FitPlan is an intelligent, full-stack web application that generates highly pers
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Node.js (v18+)
@@ -116,7 +116,7 @@ FitPlan is an intelligent, full-stack web application that generates highly pers
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 workout_planner/
@@ -145,7 +145,7 @@ workout_planner/
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 1. Fork the project
 2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
 3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
